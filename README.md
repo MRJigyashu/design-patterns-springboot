@@ -1,0 +1,11 @@
+--Implemented Design Patterns
+- Singleton Pattern
+- Factory Pattern
+- Strategy Pattern
+- Facade Pattern
+- Chain of Responsibility Pattern
+
+-- APIs
+- DiseaseSH Count
+- John Hopkins Count
+- Infected Ratio Calculation
